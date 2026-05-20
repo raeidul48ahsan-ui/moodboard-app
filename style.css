@@ -1,0 +1,79 @@
+.mood-app {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.controls {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#inspiration-input {
+    padding: 10px;
+    border: 3px solid black;
+    font-weight: bold;
+    outline: none;
+}
+
+/* The Grid Layout */
+#board-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Individual Mood Card */
+.mood-card {
+    padding: 0px;
+    overflow: hidden;
+    border: 4px solid black;
+    background-color: #fff;
+    box-shadow: 8px 8px 0px black;
+    position: relative;
+    transition: 0.2s;
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.mood-card p {
+    padding: 0 15px 15px 15px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding: 0 15px 15px 15px;
+}
+
+.card-btn {
+    padding: 5px;
+    border: 2px solid black;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.card-caption-input {
+    width: 100%;
+    box-sizing: border-box; /* Keeps padding inside bounds */
+    padding: 8px;
+    margin: 10px 0;
+    border: 2px solid black;
+    font-family: inherit;
+    font-weight: bold;
+    outline: none;
+    background: transparent;
+}
+
+.card-caption-input:focus {
+    background: white;
+}
